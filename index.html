@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kyle Moses, Systems Engineer</title>
-<meta name="description" content="Kyle Moses is a systems engineer in the Chicago area who supports plant servers, networks and connected devices, with a background in computer assembly and repair.">
+<meta name="description" content="Kyle Moses is a Systems Engineer in the Chicago area who supports servers, networks and connected devices, with a background in computer assembly and repair.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#070d1c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070d1c'/%3E%3Cpath d='M12 25 20 7' stroke='%233d8bff' stroke-width='5'/%3E%3C/svg%3E">
@@ -102,16 +102,27 @@ footer { background:radial-gradient(34rem 18rem at 30% 100%, rgb(35 104 255 / .3
   .groups, .certs { grid-template-columns:1fr 1fr; gap:.3rem 1.5rem; }
   .chips { gap:0 .8rem; margin:0; } .chips li { background:none; color:#000; padding:0; font-size:9pt; }
 }
+.tags{margin:.6rem 0 0;font-size:.8rem;color:var(--blue)}
+.lead{font-size:1.15rem;max-width:44rem;margin:0 0 1.25rem}
+.flow{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.75rem;grid-template-columns:minmax(0,1fr);counter-reset:s}
+.flow li{counter-increment:s;border-top:3px solid var(--blue);background:var(--card);border-radius:0 0 12px 12px;padding:.9rem 1rem}
+.flow strong{display:block}
+.flow strong::before{content:counter(s) ". ";color:var(--blue)}
+.flow span{color:var(--soft);font-size:.92rem}
+@media (min-width:760px){.flow{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.saved{border-left:4px solid var(--blue);padding:.2rem 0 .2rem 1rem;margin:0 0 1.25rem}
+.saved strong{display:block;font-size:2.6rem;line-height:1.15}
+.saved span{color:var(--soft)}
 </style>
 </head>
 <body>
-<nav aria-label="Sections"><div class="wrap"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><a href="#experience">Experience</a><a href="#ai">AI</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
 <header><div class="wrap hero">
   <img class="photo" src="kyle-moses.jpg" alt="Kyle Moses" width="240" height="240">
   <div>
   <h1>Kyle Moses</h1>
-  <p class="intro">Systems engineer who keeps plant servers, networks and connected devices running, with a background in building and repairing the hardware itself.</p>
-  <div class="links"><a class="btn main" href="mailto:kylemoses23@gmail.com" data-print="kylemoses23@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/thekylemoses/" data-print="linkedin.com/in/thekylemoses">LinkedIn</a></div>
+  <p class="intro">Systems Engineer building AI Automation that gets real work done, with hands-on experience from the hardware bench to the server.</p>
+  <div class="links"><a class="btn main" href="mailto:kylemoses23@gmail.com" data-print="kylemoses23@gmail.com">Email Me</a><a class="btn" href="https://www.linkedin.com/in/thekylemoses/" data-print="linkedin.com/in/thekylemoses">LinkedIn</a></div>
 </div></div></header>
 <main class="wrap">
   <section id="experience">
@@ -120,8 +131,8 @@ footer { background:radial-gradient(34rem 18rem at 30% 100%, rgb(35 104 255 / .3
         <span class="logo"><img src="logos/spindle.png" alt="Spindle logo" width="151" height="40"></span>
         <div>
           <h3>Systems Engineer II</h3>
-          <p class="meta"><strong>Spindle</strong><br>June 2026 to present · Woodridge, IL</p>
-          <ul><li>Handles escalated support for laundry plants across the country, covering on-site servers, SQL Server, IIS, PLCs and IoT devices.</li><li>Configures and tunes production-counting hardware, with live validation to keep plant data accurate.</li><li>Audits and repairs Aruba wireless networks, with documented changes and a rollback plan every time.</li><li>Builds AI-assisted tools with Claude Code, PowerShell and SQL that standardize triage, diagnostics and bench setup.</li><li>Mentors support specialists and works with engineering on root-cause fixes.</li></ul>
+          <p class="meta"><strong>Spindle</strong><br>June 2026 to Present · Woodridge, IL</p>
+          <ul><li>Escalation point for complex support issues across plant servers, databases and connected devices.</li><li>Sets up and tunes production-counting hardware so plant data stays accurate.</li><li>Troubleshoots wireless networks and data connections with equipment vendors.</li><li>Handles hardware orders from quote through setup and deployment.</li><li>Builds AI-assisted automation with Claude Code, PowerShell and SQL.</li><li>Mentors support specialists and partners with engineering on root-cause fixes.</li></ul>
         </div>
       </article>
       <article class="card job">
@@ -145,25 +156,32 @@ footer { background:radial-gradient(34rem 18rem at 30% 100%, rgb(35 104 255 / .3
         <div>
           <h3>Advanced Repair Agent</h3>
           <p class="meta"><strong>Best Buy Geek Squad</strong><br>January 2024 to September 2025 · Downers Grove, IL</p>
-          <ul><li>Diagnosed hardware faults, malware and performance problems on customer devices.</li><li>Recovered failed Windows systems, migrated customer data and automated app reinstalls.</li><li>Built custom PCs to order.</li></ul>
+          <ul><li>Started as a Consultation Agent and moved up to Advanced Repair Agent.</li><li>Diagnosed hardware faults, malware and performance problems on customer devices.</li><li>Recovered failed Windows systems, migrated customer data and automated app reinstalls.</li><li>Built custom PCs to order.</li></ul>
         </div>
       </article>
       <article class="card job">
         <span class="logo"><img src="logos/sonic.svg" alt="Sonic Drive-In logo" width="85" height="46"></span>
         <div>
-          <h3>Restaurant Manager</h3>
+          <h3>Crew Member to Restaurant Manager</h3>
           <p class="meta"><strong>Sonic Drive-In</strong><br>July 2018 to January 2024 · Lockport, IL</p>
           <ul><li>Started as a crew member and was promoted three times, to shift, assistant and restaurant manager.</li><li>Ran daily operations, inventory and scheduling with a team of 8+.</li></ul>
         </div>
       </article>
   </section>
+  <section id="ai">
+    <h2>AI Automation</h2>
+    <p class="saved"><strong>25+ Hours</strong><span>Saved every month by my automations</span></p>
+    <p class="lead">I build automations with Claude Code that do real work on servers and devices.</p>
+    <ol class="flow"><li><strong>Task</strong><span>Something needs doing on a server.</span></li><li><strong>Claude Code</strong><span>Works out the steps.</span></li><li><strong>NinjaOne API</strong><span>Carries the script to the right server.</span></li><li><strong>PowerShell and SQL</strong><span>Do the work, with guards on writes, rollback and timeouts.</span></li></ol>
+    <ul class="certs"><li class="card"><div><h3>Server Automation</h3><p class="meta">Built into a toolkit I developed with three teammates. I maintain its two most active components.</p><p class="tags">Claude Code, NinjaOne, PowerShell, SQL</p></div></li><li class="card"><div><h3>Device Setup</h3><p class="meta">A 95-device order took over 16 hours by hand. My Bench Toolkit now automates the setup.</p><p class="tags">PowerShell, DHCP, IoT devices</p></div></li><li class="card"><div><h3>Order Workflow</h3><p class="meta">Turns orders into configuration instructions, order sheets and deployment notes.</p><p class="tags">Claude Code, Asana</p></div></li><li class="card"><div><h3>Scheduled Learning</h3><p class="meta">Collects lessons from daily work and folds them back into the shared toolkit.</p><p class="tags">Claude Code</p></div></li></ul>
+  </section>
   <section id="skills">
     <h2>Skills</h2>
-    <div class="groups"><div><h3>Systems</h3><ul class="chips"><li>Windows 10 and 11</li><li>macOS</li><li>iOS</li><li>Android</li><li>SQL Server</li><li>IIS</li></ul></div><div><h3>Networks and devices</h3><ul class="chips"><li>Aruba Instant</li><li>DHCP</li><li>PLCs</li><li>Modbus</li><li>Advantech WISE IoT</li></ul></div><div><h3>Tools</h3><ul class="chips"><li>PowerShell</li><li>SQL</li><li>Claude Code</li><li>ServiceNow</li><li>PC-Doctor</li><li>Webroot</li><li>Trend Micro</li></ul></div><div><h3>Hardware</h3><ul class="chips"><li>Dell warranty repair</li><li>Custom PC builds</li><li>Laptop, tablet and phone repair</li><li>ESD compliance</li></ul></div></div>
+    <div class="groups"><div><h3>AI Automation</h3><ul class="chips"><li>Claude Code</li><li>Copilot</li><li>AI-assisted Tooling</li><li>Agentic Workflows</li><li>Generative AI</li><li>Swifteq Zendesk MCP</li><li>Microsoft 365</li><li>Asana</li><li>PowerShell</li><li>SQL</li></ul></div><div><h3>Systems</h3><ul class="chips"><li>Windows 10 and 11</li><li>macOS</li><li>iOS</li><li>Android</li><li>SQL Server</li><li>IIS</li></ul></div><div><h3>Networks and Devices</h3><ul class="chips"><li>Aruba Instant</li><li>DHCP</li><li>PLCs</li><li>Modbus</li><li>Advantech WISE IoT</li></ul></div><div><h3>Tools</h3><ul class="chips"><li>Zendesk</li><li>NinjaOne</li><li>ServiceNow</li><li>PC-Doctor</li><li>Webroot</li><li>Trend Micro</li></ul></div><div><h3>Hardware</h3><ul class="chips"><li>Dell Warranty Repair</li><li>Custom PC Builds</li><li>Laptop, Tablet and Phone Repair</li><li>ESD Compliance</li></ul></div></div>
   </section>
   <section id="certifications">
     <h2>Certifications</h2>
-    <ul class="certs"><li class="card"><span class="logo"><img src="logos/apple.svg" alt="Apple logo" width="24" height="24"></span><div><h3>Apple Certified Technician</h3><p class="meta">Apple, 2024 to 2026</p></div></li><li class="card"><span class="logo"><img src="logos/dell.svg" alt="Dell logo" width="24" height="24"></span><div><h3>Enterprise Self-Dispatch Technician</h3><p class="meta">Dell Technologies</p></div></li><li class="card"><span class="logo"><img src="logos/google.svg" alt="Google logo" width="24" height="24"></span><div><h3>Technical Support Fundamentals</h3><p class="meta">Google</p></div></li><li class="card"><span class="logo"><img src="logos/learnquest.png" alt="LearnQuest logo" width="100" height="50"></span><div><h3>Oracle SQL Basics</h3><p class="meta">LearnQuest</p></div></li></ul>
+    <ul class="certs"><li class="card"><span class="logo"><img src="logos/microsoft.svg" alt="Microsoft logo" width="23" height="23"></span><div><h3>Career Essentials in Generative AI</h3><p class="meta">Microsoft and LinkedIn, 2026</p></div></li><li class="card"><span class="logo"><img src="logos/apple.svg" alt="Apple logo" width="24" height="24"></span><div><h3>Apple Certified Technician</h3><p class="meta">Apple, 2024 to 2026</p></div></li><li class="card"><span class="logo"><img src="logos/dell.svg" alt="Dell logo" width="24" height="24"></span><div><h3>Enterprise Self-Dispatch Technician</h3><p class="meta">Dell Technologies</p></div></li><li class="card"><span class="logo"><img src="logos/google.svg" alt="Google logo" width="24" height="24"></span><div><h3>Technical Support Fundamentals</h3><p class="meta">Google</p></div></li><li class="card"><span class="logo"><img src="logos/learnquest.png" alt="LearnQuest logo" width="100" height="50"></span><div><h3>Oracle SQL Basics</h3><p class="meta">LearnQuest</p></div></li></ul>
     <h2>Education</h2>
     <div class="card edu"><span class="logo"><img src="logos/lewis.png" alt="Lewis University logo" width="409" height="211"></span><div><h3>B.S. Computer Science</h3><p class="meta"><strong>Lewis University</strong><br>2023 · Romeoville, IL</p></div></div>
   </section>
@@ -171,7 +189,7 @@ footer { background:radial-gradient(34rem 18rem at 30% 100%, rgb(35 104 255 / .3
 <footer><section id="contact" class="wrap">
   <h2>Contact</h2>
   <p class="intro">Based in Lockport, Illinois.</p>
-  <div class="links"><a class="btn main" href="mailto:kylemoses23@gmail.com" data-print="kylemoses23@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/thekylemoses/" data-print="linkedin.com/in/thekylemoses">LinkedIn</a></div>
+  <div class="links"><a class="btn main" href="mailto:kylemoses23@gmail.com" data-print="kylemoses23@gmail.com">Email Me</a><a class="btn" href="https://www.linkedin.com/in/thekylemoses/" data-print="linkedin.com/in/thekylemoses">LinkedIn</a></div>
 </section></footer>
 <script>
 const links = [...document.querySelectorAll('nav a')];
