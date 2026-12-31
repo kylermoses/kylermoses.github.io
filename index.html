@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kyle Moses, Systems Engineer</title>
+<meta name="description" content="Kyle Moses is a systems engineer in the Chicago area who supports plant servers, networks and connected devices, with a background in computer assembly and repair.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#070d1c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070d1c'/%3E%3Cpath d='M12 25 20 7' stroke='%233d8bff' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap">
+<style>
+:root { --ground:#070d1c; --card:#0d1730; --line:#1e2d52; --ink:#eef3ff; --soft:#a6b4d0; --blue:#3d8bff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; scroll-padding-top:4.5rem; -webkit-text-size-adjust:100%; }
+body { background:var(--ground); color:var(--ink); font:400 1.0625rem/1.6 "Instrument Sans",system-ui,sans-serif; -webkit-font-smoothing:antialiased; overflow-wrap:break-word; }
+.wrap { max-width:60rem; margin:0 auto; padding-inline:max(1.15rem,env(safe-area-inset-left)) max(1.15rem,env(safe-area-inset-right)); }
+a { color:inherit; text-decoration:none; -webkit-tap-highlight-color:rgb(61 139 255 / .25); }
+a:focus-visible { outline:2px solid var(--blue); outline-offset:3px; border-radius:6px; }
+ul { list-style:none; }
+
+nav { position:sticky; top:0; z-index:2; background:rgb(7 13 28 / .94); border-bottom:1px solid var(--line); }
+nav .wrap { display:flex; justify-content:space-between; }
+nav a { display:flex; align-items:center; min-height:3rem; padding-inline:.2rem; font-size:clamp(.82rem,3.9vw,.95rem); font-weight:500; color:var(--soft); box-shadow:inset 0 0 0 var(--blue); transition:color .15s, box-shadow .15s; }
+nav a:hover, nav a[aria-current] { color:var(--ink); }
+nav a[aria-current] { box-shadow:inset 0 -3px 0 var(--blue); }
+
+header { background:radial-gradient(38rem 24rem at 22% 42%, rgb(35 104 255 / .5), transparent 72%); padding:4rem 0 3.5rem; }
+h1 { font-size:clamp(3.4rem,17vw,8.5rem); font-weight:700; line-height:.92; letter-spacing:-.035em; margin-left:-.04em; }
+.intro { max-width:34rem; margin-top:1.5rem; font-size:clamp(1.15rem,2.6vw,1.45rem); line-height:1.45; text-wrap:pretty; }
+.links { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.75rem; }
+.btn { display:flex; align-items:center; justify-content:center; min-height:3.1rem; padding:.5rem 1.3rem; border:1px solid #38528f; border-radius:.6rem; font-weight:600; transition:background .15s, border-color .15s; }
+.btn:hover { border-color:var(--blue); background:var(--card); }
+.btn.main { background:var(--blue); border-color:var(--blue); color:#04102a; }
+.btn.main:hover { background:#68a5ff; }
+
+.photo { display:block; width:8.5rem; height:8.5rem; margin-bottom:1.5rem; object-fit:cover; border-radius:50%; border:3px solid var(--blue); box-shadow:0 0 2.5rem rgb(61 139 255 / .5); }
+
+section { padding:2.75rem 0; }
+h2 { position:relative; padding-left:1.35rem; margin-bottom:1.5rem; font-size:1.85rem; font-weight:700; line-height:1.2; letter-spacing:-.02em; }
+h2::before { content:""; position:absolute; left:.35rem; top:.12em; width:5px; height:1em; background:var(--blue); transform:rotate(20deg); }
+h3 { font-size:1.2rem; font-weight:600; line-height:1.3; }
+.meta { color:var(--soft); font-size:1rem; line-height:1.5; margin-top:.2rem; }
+.meta strong { color:#8fbaff; font-weight:600; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:.9rem; padding:1.25rem; transition:border-color .2s, box-shadow .2s; }
+.card:hover, .card:active { border-color:var(--blue); box-shadow:0 0 2rem rgb(61 139 255 / .22); }
+.logo { display:grid; place-items:center; flex:none; width:7rem; height:3.5rem; padding:.55rem .7rem; background:#fff; border-radius:.55rem; }
+.logo { grid-template:minmax(0,1fr) / minmax(0,1fr); }
+.logo img { display:block; width:100%; height:100%; min-height:0; object-fit:contain; }
+.job { display:grid; gap:1rem; }
+.job + .job { margin-top:1rem; }
+.job ul { margin-top:.8rem; max-width:40rem; }
+.job li { text-wrap:pretty; }
+.job li + li { margin-top:.55rem; }
+.groups { display:grid; gap:1.6rem; }
+.chips { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.65rem; }
+.chips li { padding:.3rem .75rem; border-radius:.45rem; background:#13234a; color:#d5e3ff; font-size:.98rem; }
+.certs { display:grid; gap:.85rem; }
+.certs li { display:flex; align-items:center; gap:1rem; padding:1rem; }
+.certs .logo { width:5.6rem; }
+.certs h3 { font-size:1.08rem; }
+.certs + h2 { margin-top:3.5rem; }
+.edu { display:flex; align-items:center; gap:1rem; }
+@media (max-width:30rem) { .edu { padding:1rem; } .edu .logo { width:5.6rem; } .edu h3 { font-size:1.08rem; } }
+footer { background:radial-gradient(34rem 18rem at 30% 100%, rgb(35 104 255 / .38), transparent 72%); padding-bottom:calc(2rem + env(safe-area-inset-bottom)); }
+@media (max-width:30rem) { .btn { flex:1 1 100%; } }
+@media (min-width:44rem) {
+  .wrap { padding-inline:2rem; }
+  nav .wrap { justify-content:flex-start; gap:1.75rem; }
+  nav a { font-size:1rem; min-height:3.5rem; }
+  header { padding:7rem 0 5.5rem; }
+  .hero { display:flex; flex-direction:row-reverse; align-items:center; justify-content:space-between; gap:2.5rem; }
+  .hero:has(.photo) h1 { font-size:clamp(4rem,10vw,6.6rem); }
+  .photo { flex:none; width:15rem; height:15rem; margin:0; }
+  section { padding:3.5rem 0; }
+  .card { padding:1.75rem; }
+  .job { grid-template-columns:7rem 1fr; gap:1.75rem; }
+  .certs, .groups { grid-template-columns:1fr 1fr; }
+  .certs li { padding:1.15rem; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
+@media print {
+  :root { --ground:#fff; --card:#fff; --line:#bbb; --ink:#000; --soft:#444; }
+  @page { margin:.5in; }
+  body { font-size:9pt; line-height:1.32; }
+  nav, footer, h2::before, .logo, .photo { display:none; }
+  .wrap { max-width:none; padding:0; }
+  header { background:none; padding:0; }
+  h1 { font-size:26pt; } .intro { font-size:10.5pt; margin-top:.4rem; max-width:none; }
+  .links { margin-top:.3rem; gap:1.5rem; }
+  .btn, .btn.main { all:unset; font-weight:600; }
+  .btn[data-print]::after { content:": " attr(data-print); }
+  section { padding:.7rem 0 0; }
+  h2, .certs + h2 { font-size:12pt; padding:0; margin:0 0 .3rem; border-bottom:1px solid #bbb; }
+  .certs + h2 { margin-top:.7rem; }
+  h3, .certs h3 { font-size:10pt; } .meta { font-size:9pt; margin:0; } .meta strong { color:#000; } .meta br { display:none; } .meta strong::after { content:" · "; }
+  .card, .certs li { border:0; padding:0; box-shadow:none; break-inside:avoid; }
+  .job { display:block; } .job + .job { margin-top:.5rem; }
+  .job ul { margin-top:.15rem; max-width:none; } .job li + li { margin-top:0; }
+  .groups, .certs { grid-template-columns:1fr 1fr; gap:.3rem 1.5rem; }
+  .chips { gap:0 .8rem; margin:0; } .chips li { background:none; color:#000; padding:0; font-size:9pt; }
+}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
+<header><div class="wrap hero">
+  <img class="photo" src="kyle-moses.jpg" alt="Kyle Moses" width="240" height="240">
+  <div>
+  <h1>Kyle Moses</h1>
+  <p class="intro">Systems engineer who keeps plant servers, networks and connected devices running, with a background in building and repairing the hardware itself.</p>
+  <div class="links"><a class="btn main" href="mailto:kylemoses23@gmail.com" data-print="kylemoses23@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/thekylemoses/" data-print="linkedin.com/in/thekylemoses">LinkedIn</a></div>
+</div></div></header>
+<main class="wrap">
+  <section id="experience">
+    <h2>Experience</h2>
+      <article class="card job">
+        <span class="logo"><img src="logos/spindle.png" alt="Spindle logo" width="151" height="40"></span>
+        <div>
+          <h3>Systems Engineer II</h3>
+          <p class="meta"><strong>Spindle</strong><br>June 2026 to present · Woodridge, IL</p>
+          <ul><li>Handles escalated support for laundry plants across the country, covering on-site servers, SQL Server, IIS, PLCs and IoT devices.</li><li>Configures and tunes production-counting hardware, with live validation to keep plant data accurate.</li><li>Audits and repairs Aruba wireless networks, with documented changes and a rollback plan every time.</li><li>Builds AI-assisted tools with Claude Code, PowerShell and SQL that standardize triage, diagnostics and bench setup.</li><li>Mentors support specialists and works with engineering on root-cause fixes.</li></ul>
+        </div>
+      </article>
+      <article class="card job">
+        <span class="logo"><img src="logos/ecolab.svg" alt="Ecolab logo" width="334" height="64"></span>
+        <div>
+          <h3>Device Hub Specialist</h3>
+          <p class="meta"><strong>Ecolab</strong><br>September 2025 to June 2026 · Naperville, IL</p>
+          <ul><li>Managed ServiceNow device requests for every Ecolab site in North America, covering broken hardware and upgrades.</li><li>Configured and shipped laptops, tablets and phones to end users and new hires.</li><li>Reset, cleaned and quality-checked returned equipment, or routed it for warranty service.</li><li>Performed warranty repairs on company Dell laptops as a certified technician.</li></ul>
+        </div>
+      </article>
+      <article class="card job">
+        <span class="logo"><img src="logos/wi-tronix.png" alt="Wi-Tronix logo" width="400" height="400"></span>
+        <div>
+          <h3>Computer Engineer Technician</h3>
+          <p class="meta"><strong>Wi-Tronix</strong><br>October 2024 to May 2025 · Bolingbrook, IL</p>
+          <ul><li>Assembled onboard computers for locomotives to precise hardware specifications.</li><li>Built 6+ units a day with a defect rate under 5%, ahead of company quality benchmarks.</li><li>Introduced workflow improvements that raised build efficiency.</li></ul>
+        </div>
+      </article>
+      <article class="card job">
+        <span class="logo"><img src="logos/geek-squad.png" alt="Geek Squad logo" width="400" height="256"></span>
+        <div>
+          <h3>Advanced Repair Agent</h3>
+          <p class="meta"><strong>Best Buy Geek Squad</strong><br>January 2024 to September 2025 · Downers Grove, IL</p>
+          <ul><li>Diagnosed hardware faults, malware and performance problems on customer devices.</li><li>Recovered failed Windows systems, migrated customer data and automated app reinstalls.</li><li>Built custom PCs to order.</li></ul>
+        </div>
+      </article>
+      <article class="card job">
+        <span class="logo"><img src="logos/sonic.svg" alt="Sonic Drive-In logo" width="85" height="46"></span>
+        <div>
+          <h3>Restaurant Manager</h3>
+          <p class="meta"><strong>Sonic Drive-In</strong><br>July 2018 to January 2024 · Lockport, IL</p>
+          <ul><li>Started as a crew member and was promoted three times, to shift, assistant and restaurant manager.</li><li>Ran daily operations, inventory and scheduling with a team of 8+.</li></ul>
+        </div>
+      </article>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="groups"><div><h3>Systems</h3><ul class="chips"><li>Windows 10 and 11</li><li>macOS</li><li>iOS</li><li>Android</li><li>SQL Server</li><li>IIS</li></ul></div><div><h3>Networks and devices</h3><ul class="chips"><li>Aruba Instant</li><li>DHCP</li><li>PLCs</li><li>Modbus</li><li>Advantech WISE IoT</li></ul></div><div><h3>Tools</h3><ul class="chips"><li>PowerShell</li><li>SQL</li><li>Claude Code</li><li>ServiceNow</li><li>PC-Doctor</li><li>Webroot</li><li>Trend Micro</li></ul></div><div><h3>Hardware</h3><ul class="chips"><li>Dell warranty repair</li><li>Custom PC builds</li><li>Laptop, tablet and phone repair</li><li>ESD compliance</li></ul></div></div>
+  </section>
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul class="certs"><li class="card"><span class="logo"><img src="logos/apple.svg" alt="Apple logo" width="24" height="24"></span><div><h3>Apple Certified Technician</h3><p class="meta">Apple, 2024 to 2026</p></div></li><li class="card"><span class="logo"><img src="logos/dell.svg" alt="Dell logo" width="24" height="24"></span><div><h3>Enterprise Self-Dispatch Technician</h3><p class="meta">Dell Technologies</p></div></li><li class="card"><span class="logo"><img src="logos/google.svg" alt="Google logo" width="24" height="24"></span><div><h3>Technical Support Fundamentals</h3><p class="meta">Google</p></div></li><li class="card"><span class="logo"><img src="logos/learnquest.png" alt="LearnQuest logo" width="100" height="50"></span><div><h3>Oracle SQL Basics</h3><p class="meta">LearnQuest</p></div></li></ul>
+    <h2>Education</h2>
+    <div class="card edu"><span class="logo"><img src="logos/lewis.png" alt="Lewis University logo" width="409" height="211"></span><div><h3>B.S. Computer Science</h3><p class="meta"><strong>Lewis University</strong><br>2023 · Romeoville, IL</p></div></div>
+  </section>
+</main>
+<footer><section id="contact" class="wrap">
+  <h2>Contact</h2>
+  <p class="intro">Based in Lockport, Illinois.</p>
+  <div class="links"><a class="btn main" href="mailto:kylemoses23@gmail.com" data-print="kylemoses23@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/thekylemoses/" data-print="linkedin.com/in/thekylemoses">LinkedIn</a></div>
+</section></footer>
+<script>
+const links = [...document.querySelectorAll('nav a')];
+const parts = links.map(a => document.querySelector(a.hash));
+function mark() {
+  const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+  let on = -1;
+  parts.forEach((p, i) => { if (p.getBoundingClientRect().top < innerHeight * .35) on = i; });
+  if (end) on = parts.length - 1;
+  links.forEach((a, i) => i === on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+}
+addEventListener('scroll', mark, { passive: true });
+addEventListener('resize', mark);
+mark();
+</script>
+</body>
+</html>
