@@ -113,6 +113,33 @@ footer { background:radial-gradient(34rem 18rem at 30% 100%, rgb(35 104 255 / .3
 .saved{border-left:4px solid var(--blue);padding:.2rem 0 .2rem 1rem;margin:0 0 1.25rem}
 .saved strong{display:block;font-size:2.6rem;line-height:1.15}
 .saved span{color:var(--soft)}
+@media print{}
+.card.job{display:block;padding:0}
+.job summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;padding:1.1rem 3rem 1.1rem 1.25rem;position:relative}
+.job summary::-webkit-details-marker{display:none}
+.job .head{flex:1 1 14rem;min-width:0}
+.job .head h3{margin:0}
+.job .head .meta{display:block;margin:0}
+.job .chev{position:absolute;right:1.25rem;top:50%;width:9px;height:9px;margin-top:-7px;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg)}
+.job details[open] .chev{transform:translateY(4px) rotate(225deg)}
+.job details li{margin:0 0 .4rem}
+.job details li::marker{color:var(--blue)}
+.job .detail{border-top:1px solid var(--line);padding:.9rem 1.25rem 1.1rem}
+.job .detail ul{margin:0;padding-left:1.15rem;max-width:none;list-style:disc}
+.job .detail h4{margin:.9rem 0 .4rem;color:var(--blue);font-size:.95rem}
+.job .detail h4:first-child{margin-top:0}
+.job .detail h4 span{color:var(--soft);font-weight:400;font-size:.82rem;margin-left:.35rem;white-space:nowrap}
+#skills .groups{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){#skills .groups{grid-template-columns:repeat(2,minmax(0,1fr))}#skills .lead-skill{grid-column:1/-1}}
+#skills .skill{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.25rem;transition:border-color .2s,transform .2s}
+#skills .skill:hover{border-color:var(--blue);transform:translateY(-3px)}
+#skills .lead-skill{background:linear-gradient(135deg,rgba(61,139,255,.28),var(--card) 70%);border-color:var(--blue)}
+.skill-top{display:flex;gap:.9rem;align-items:center;margin-bottom:1rem}
+.skill-top h3{margin:0}
+.skill-top p{margin:0;color:var(--soft);font-size:.88rem}
+.ico{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--blue);color:#04101f;box-shadow:0 0 22px rgba(61,139,255,.5)}
+#skills .chips li{background:rgba(61,139,255,.12);border:1px solid rgba(61,139,255,.35);color:var(--ink)}
+#skills .lead-skill .chips li:first-child{background:var(--blue);color:#04101f;font-weight:600}
 </style>
 </head>
 <body>
@@ -127,46 +154,11 @@ footer { background:radial-gradient(34rem 18rem at 30% 100%, rgb(35 104 255 / .3
 <main class="wrap">
   <section id="experience">
     <h2>Experience</h2>
-      <article class="card job">
-        <span class="logo"><img src="logos/spindle.png" alt="Spindle logo" width="151" height="40"></span>
-        <div>
-          <h3>Systems Engineer II</h3>
-          <p class="meta"><strong>Spindle</strong><br>June 2026 to Present · Woodridge, IL</p>
-          <ul><li>Escalation point for complex support issues across plant servers, databases and connected devices.</li><li>Sets up and tunes production-counting hardware so plant data stays accurate.</li><li>Troubleshoots wireless networks and data connections with equipment vendors.</li><li>Handles hardware orders from quote through setup and deployment.</li><li>Builds AI-assisted automation with Claude Code, PowerShell and SQL.</li><li>Mentors support specialists and partners with engineering on root-cause fixes.</li></ul>
-        </div>
-      </article>
-      <article class="card job">
-        <span class="logo"><img src="logos/ecolab.svg" alt="Ecolab logo" width="334" height="64"></span>
-        <div>
-          <h3>Device Hub Specialist</h3>
-          <p class="meta"><strong>Ecolab</strong><br>September 2025 to June 2026 · Naperville, IL</p>
-          <ul><li>Managed ServiceNow device requests for every Ecolab site in North America, covering broken hardware and upgrades.</li><li>Configured and shipped laptops, tablets and phones to end users and new hires.</li><li>Reset, cleaned and quality-checked returned equipment, or routed it for warranty service.</li><li>Performed warranty repairs on company Dell laptops as a certified technician.</li></ul>
-        </div>
-      </article>
-      <article class="card job">
-        <span class="logo"><img src="logos/wi-tronix.png" alt="Wi-Tronix logo" width="400" height="400"></span>
-        <div>
-          <h3>Computer Engineer Technician</h3>
-          <p class="meta"><strong>Wi-Tronix</strong><br>October 2024 to May 2025 · Bolingbrook, IL</p>
-          <ul><li>Assembled onboard computers for locomotives to precise hardware specifications.</li><li>Built 6+ units a day with a defect rate under 5%, ahead of company quality benchmarks.</li><li>Introduced workflow improvements that raised build efficiency.</li></ul>
-        </div>
-      </article>
-      <article class="card job">
-        <span class="logo"><img src="logos/geek-squad.png" alt="Geek Squad logo" width="400" height="256"></span>
-        <div>
-          <h3>Advanced Repair Agent</h3>
-          <p class="meta"><strong>Best Buy Geek Squad</strong><br>January 2024 to September 2025 · Downers Grove, IL</p>
-          <ul><li>Started as a Consultation Agent and moved up to Advanced Repair Agent.</li><li>Diagnosed hardware faults, malware and performance problems on customer devices.</li><li>Recovered failed Windows systems, migrated customer data and automated app reinstalls.</li><li>Built custom PCs to order.</li></ul>
-        </div>
-      </article>
-      <article class="card job">
-        <span class="logo"><img src="logos/sonic.svg" alt="Sonic Drive-In logo" width="85" height="46"></span>
-        <div>
-          <h3>Crew Member to Restaurant Manager</h3>
-          <p class="meta"><strong>Sonic Drive-In</strong><br>July 2018 to January 2024 · Lockport, IL</p>
-          <ul><li>Started as a crew member and was promoted three times, to shift, assistant and restaurant manager.</li><li>Ran daily operations, inventory and scheduling with a team of 8+.</li></ul>
-        </div>
-      </article>
+      <article class="card job"><details><summary><span class="logo"><img src="logos/spindle.png" alt="Spindle logo" width="151" height="40"></span><span class="head"><h3>Systems Engineer II</h3><span class="meta"><strong>Spindle</strong><br>Jun 2026 – Present · Woodridge, IL</span></span><span class="chev" aria-hidden="true"></span></summary><div class="detail"><ul><li>Escalation point for complex support issues from laundry customers nationwide</li><li>Diagnose and fix problems across plant servers, SQL Server databases and IIS web applications</li><li>Support PLCs and field IoT devices on the plant floor</li><li>Configure, validate and tune production-counting hardware, including Advantech WISE modules and Modbus devices</li><li>Run live count validations and adjust signal timers to keep production data accurate</li><li>Troubleshoot wireless networks and data connections with equipment vendors</li><li>Manage hardware orders from quote through bench setup and deployment</li><li>Set up plant configurations, maintenance schedules and SpindleLIVE user accounts</li><li>Build AI automation with Claude Code, PowerShell and SQL for diagnostics and bench setup</li><li>Feed lessons from daily work back into a shared team toolkit</li><li>Mentor support specialists and partner with engineering on root-cause fixes</li></ul></div></details></article>
+      <article class="card job"><details><summary><span class="logo"><img src="logos/ecolab.svg" alt="Ecolab logo" width="334" height="64"></span><span class="head"><h3>Device Hub Specialist</h3><span class="meta"><strong>Ecolab</strong><br>Sep 2025 – Jun 2026 · Naperville, IL</span></span><span class="chev" aria-hidden="true"></span></summary><div class="detail"><ul><li>Managed ServiceNow device lifecycle requests for every Ecolab site in North America</li><li>Coordinated replacements for broken hardware and devices due for upgrade</li><li>Prepared, configured and shipped laptops, tablets and phones to end users</li><li>Staged and shipped equipment for new hires</li><li>Kept inventory records of active, spare and upgraded devices</li><li>Factory reset, cleaned and quality-checked returned equipment</li><li>Routed devices for vendor warranty service</li><li>Performed warranty repairs on company Dell laptops as a certified technician</li><li>Communicated clearly with end users and internal teams through to resolution</li></ul></div></details></article>
+      <article class="card job"><details><summary><span class="logo"><img src="logos/wi-tronix.png" alt="Wi-Tronix logo" width="400" height="400"></span><span class="head"><h3>Computer Engineer Technician</h3><span class="meta"><strong>Wi-Tronix</strong><br>Oct 2024 – May 2025 · Bolingbrook, IL</span></span><span class="chev" aria-hidden="true"></span></summary><div class="detail"><ul><li>Assembled Violet onboard locomotive computers to precise build specifications</li><li>Built 6+ units a day with a defect rate under 5%</li><li>Managed internal cabling cleanly to prevent interference and strain</li><li>Verified connections with audible clicks, pull tests and gold witness marks</li><li>Tested ESD smocks, wrist straps, heel straps and mats daily</li><li>Verified torque driver calibration and applied manufacturer torque levels</li><li>Documented defects and worked with quality checkers to resolve failed units</li><li>Introduced workflow improvements that raised build efficiency</li></ul></div></details></article>
+      <article class="card job"><details><summary><span class="logo"><img src="logos/geek-squad.png" alt="Geek Squad logo" width="400" height="256"></span><span class="head"><h3>Advanced Repair Agent</h3><span class="meta"><strong>Best Buy Geek Squad</strong><br>Jan 2024 – Sep 2025 · Downers Grove, IL</span></span><span class="chev" aria-hidden="true"></span></summary><div class="detail"><h4>Advanced Repair Agent <span>Sep 2024 – Sep 2025</span></h4><ul><li>Diagnosed hardware faults, malware and performance problems</li><li>Repaired corrupted Windows systems, reinstalling when repair failed</li><li>Migrated customer data between devices</li><li>Automated app reinstalls with winget</li><li>Built custom desktop PCs with clean cable management</li><li>Kept a high daily repair volume with clear documentation</li></ul><h4>Consultation Agent <span>Jan 2024 – Sep 2024</span></h4></div></details></article>
+      <article class="card job"><details><summary><span class="logo"><img src="logos/sonic.svg" alt="Sonic Drive-In logo" width="85" height="46"></span><span class="head"><h3>Restaurant Manager</h3><span class="meta"><strong>Sonic Drive-In</strong><br>Jul 2018 – Jan 2024 · Lockport, IL</span></span><span class="chev" aria-hidden="true"></span></summary><div class="detail"><h4>Restaurant Manager <span>May 2023 – Jan 2024</span></h4><ul><li>Supported the General Manager on inventory, labor scheduling and team development</li><li>Built weekly schedules and managed labor targets</li><li>Trained shift leaders and assistant managers</li></ul><h4>Assistant Manager <span>Sep 2021 – May 2023</span></h4><h4>Shift Manager <span>Dec 2019 – Sep 2021</span></h4><h4>Crew Member <span>Jul 2018 – Dec 2019</span></h4></div></details></article>
   </section>
   <section id="ai">
     <h2>AI Automation</h2>
@@ -177,7 +169,7 @@ footer { background:radial-gradient(34rem 18rem at 30% 100%, rgb(35 104 255 / .3
   </section>
   <section id="skills">
     <h2>Skills</h2>
-    <div class="groups"><div><h3>AI Automation</h3><ul class="chips"><li>Claude Code</li><li>Copilot</li><li>AI-assisted Tooling</li><li>Agentic Workflows</li><li>Generative AI</li><li>Swifteq Zendesk MCP</li><li>Microsoft 365</li><li>Asana</li><li>PowerShell</li><li>SQL</li></ul></div><div><h3>Systems</h3><ul class="chips"><li>Windows 10 and 11</li><li>macOS</li><li>iOS</li><li>Android</li><li>SQL Server</li><li>IIS</li></ul></div><div><h3>Networks and Devices</h3><ul class="chips"><li>Aruba Instant</li><li>DHCP</li><li>PLCs</li><li>Modbus</li><li>Advantech WISE IoT</li></ul></div><div><h3>Tools</h3><ul class="chips"><li>Zendesk</li><li>NinjaOne</li><li>ServiceNow</li><li>PC-Doctor</li><li>Webroot</li><li>Trend Micro</li></ul></div><div><h3>Hardware</h3><ul class="chips"><li>Dell Warranty Repair</li><li>Custom PC Builds</li><li>Laptop, Tablet and Phone Repair</li><li>ESD Compliance</li></ul></div></div>
+    <div class="groups"><div class="skill lead-skill"><div class="skill-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 16v4M17 18h4"/></svg></span><div><h3>AI Automation</h3><p>Making work run itself</p></div></div><ul class="chips"><li>Claude Code</li><li>Copilot</li><li>AI-assisted Tooling</li><li>Agentic Workflows</li><li>Generative AI</li><li>Swifteq Zendesk MCP</li><li>Microsoft 365</li><li>Asana</li><li>PowerShell</li><li>SQL</li></ul></div><div class="skill"><div class="skill-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span><div><h3>Systems</h3><p>Where the work lives</p></div></div><ul class="chips"><li>Windows 10 and 11</li><li>macOS</li><li>iOS</li><li>Android</li><li>SQL Server</li><li>IIS</li></ul></div><div class="skill"><div class="skill-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><path d="M12 19.5h.01"/></svg></span><div><h3>Networks and Devices</h3><p>Keeping plants connected</p></div></div><ul class="chips"><li>Aruba Instant</li><li>DHCP</li><li>PLCs</li><li>Modbus</li><li>Advantech WISE IoT</li></ul></div><div class="skill"><div class="skill-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-3-3z"/></svg></span><div><h3>Tools</h3><p>My daily kit</p></div></div><ul class="chips"><li>Zendesk</li><li>NinjaOne</li><li>ServiceNow</li><li>PC-Doctor</li><li>Webroot</li><li>Trend Micro</li></ul></div><div class="skill"><div class="skill-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><div><h3>Hardware</h3><p>Hands-on repair and builds</p></div></div><ul class="chips"><li>Dell Warranty Repair</li><li>Custom PC Builds</li><li>Laptop, Tablet and Phone Repair</li><li>ESD Compliance</li></ul></div></div>
   </section>
   <section id="certifications">
     <h2>Certifications</h2>
@@ -192,6 +184,7 @@ footer { background:radial-gradient(34rem 18rem at 30% 100%, rgb(35 104 255 / .3
   <div class="links"><a class="btn main" href="mailto:kylemoses23@gmail.com" data-print="kylemoses23@gmail.com">Email Me</a><a class="btn" href="https://www.linkedin.com/in/thekylemoses/" data-print="linkedin.com/in/thekylemoses">LinkedIn</a></div>
 </section></footer>
 <script>
+addEventListener('beforeprint', () => document.querySelectorAll('.job details').forEach(d => d.open = true));
 const links = [...document.querySelectorAll('nav a')];
 const parts = links.map(a => document.querySelector(a.hash));
 function mark() {
